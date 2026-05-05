@@ -1,0 +1,104 @@
+* {
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+.info-box img {
+    width: 150px;
+    border-radius: 50%;
+    border: 2px solid white;
+    cursor: default;
+    
+    pointer-events: none;
+}
+
+.info {
+    line-height: 2em;
+    margin: 1em;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    /* background-color: red; */
+    /* border: 3px solid black; */
+    background: url(bgimg.jpg) no-repeat center;
+    background-size: cover;
+
+}
+
+.profile-card {
+    background-color: rgba(48, 48, 48, 0.25);
+    backdrop-filter: blur(5px);
+    border: 1px solid white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    padding: 2% 2%;
+    border-radius: 1em;
+    color: white;
+
+    user-select: none;
+}
+
+.numbers-grid {
+    /* background-color: red; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2em;
+    
+}
+
+.numbers-grid .box {
+    line-height: 1.5em;
+}
+
+.numbers-grid .box p:first-child {
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+.profile-card .btn-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+}
+
+.btn-box button {
+    padding: 1em 2em;
+    font-size: 13px;
+    border-radius: 2em;
+    margin-bottom: 1.2em;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    border: .5px solid white
+}
+
+.btn-box .message {
+    background-color: transparent;
+    color: white;
+}
+
+.btn-box .message:hover {
+    background-color: #2f0e075e;
+    transform: scale(1.1);
+    font-weight: 500;
+}
+
+.btn-box .follow:hover {
+    font-weight: 500;
+    transform: scale(1.1);
+    background-color: #2f0e075e;
+    border: 1px solid #2f0e07;
+    color: white;
+}
